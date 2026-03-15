@@ -1,0 +1,47 @@
+﻿@model IEnumerable<HCL.Models.BookDetail>
+
+@{
+    ViewData["Title"] = "ViewAllBooks";
+}
+
+
+<p style="margin:10px">
+    <a asp-action="AddBook" style="text-decoration:none">Add New Book</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.BookName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Genre)
+            </th>
+            <th>
+                @* @Html.DisplayNameFor(model => model.Availability) *@
+                AvailabilityStatus
+            </th>
+            <th>
+                <span></span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.BookName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Genre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Availability)
+            </td>
+            <td >
+                    @Html.ActionLink("Delete Book", "RemoveBook", new { id = item.Id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

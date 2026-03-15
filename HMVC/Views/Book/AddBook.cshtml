@@ -1,0 +1,64 @@
+﻿@model HMVC.Models.Book
+
+@{
+    ViewData["Title"] = "AddBook";
+}
+
+<h1>AddBook</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="AddBook">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            @* <div class="form-group" style="display:flex; flex-direction:row">
+                <b><label asp-for="BookName" class="control-label"></label></b>
+                
+                <input asp-for="BookName" class="form-control" />
+                <span asp-validation-for="BookName" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="display:flex; flex-direction:row">
+                <b><label asp-for="Genre" class="control-label"></label></b>
+                
+                    <input asp-for="Genre" class="form-control" />
+                <span asp-validation-for="Genre" class="text-danger"></span>
+            </div> *@
+
+            <div style="display:flex; flex-direction:row"> 
+                <div style="display:flex; flex-direction:column">
+                    <b><label asp-for="BookName" class="control-label" style="margin:12px;"></label></b>
+                    <b><label asp-for="Genre" class="control-label" style="margin:12px;"></label></b>
+                    <label class="form-check-label" style="margin:12px;">@Html.DisplayNameFor(model => model.AvailabilityStatus)</label>
+
+                </div>
+                <div style="display:flex; flex-direction:column" >
+                    <div style="margin:5px 3px;">
+                        <input asp-for="BookName" class="form-control" />
+                        <span asp-validation-for="BookName" class="text-danger"></span>
+                    </div>
+                    <div style="margin:5px 3px;">
+                        <input asp-for="Genre" class="form-control" />
+                        <span asp-validation-for="Genre" class="text-danger"></span>
+                        
+                    </div>
+                    <div style="margin:14px 5px;">
+                        <b><input class="form-check-input" asp-for="AvailabilityStatus" /></b>
+                    </div>
+                    <div class="form-group" style="margin:1px 3px;">
+                        <b><input type="submit" value="Add Book" class="btn box-shadow" style="border:solid 1px black" /></b>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="ViewAllBooks" style="text-decoration:none">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

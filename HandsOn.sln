@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HCL", "HCL\HCL.csproj", "{3F9F56D6-5222-47AA-AA1D-19A8EA5D201D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMVC", "HMVC\HMVC.csproj", "{1D88323E-37D2-48BD-8140-57411DBC9422}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F9F56D6-5222-47AA-AA1D-19A8EA5D201D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F9F56D6-5222-47AA-AA1D-19A8EA5D201D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F9F56D6-5222-47AA-AA1D-19A8EA5D201D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F9F56D6-5222-47AA-AA1D-19A8EA5D201D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D88323E-37D2-48BD-8140-57411DBC9422}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D88323E-37D2-48BD-8140-57411DBC9422}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D88323E-37D2-48BD-8140-57411DBC9422}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D88323E-37D2-48BD-8140-57411DBC9422}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5D821AD-81E9-4748-B2E1-F3AFD316E021}
+	EndGlobalSection
+EndGlobal
